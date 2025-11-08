@@ -1,0 +1,110 @@
+# Rust build artifacts (LARGE - hundreds of MB)
+/target/
+**/*.rs.bk
+*.pdb
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Cargo lock file (uncomment if this is a library)
+# Cargo.lock
+
+# Incremental compilation
+**/*.rmeta
+**/*.rlib
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.project
+.settings/
+.classpath
+*.sublime-*
+.vs/
+
+# Debug files
+*.log
+*.out
+debug/
+*.dSYM/
+logs/
+
+# OS files
+Thumbs.db
+desktop.ini
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Documentation build
+/doc/
+docs/_build/
+
+# Benchmark results
+/benches/results/
+
+# Coverage reports
+*.profraw
+*.profdata
+/coverage/
+tarpaulin-report.html
+lcov.info
+
+# Test artifacts
+*.test
+
+# RustRover / Fleet
+.fleet
+
+# Dependency directories (if using alternative package managers)
+node_modules/
+vendor/
+
+# Lock files for other tools
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Compiled documentation
+*.html
+*.pdf
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Profiling data
+*.prof
+perf.data
+perf.data.old
+
+# Flamegraph
+flamegraph.svg
+perf.svg
