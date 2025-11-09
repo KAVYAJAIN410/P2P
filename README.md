@@ -69,6 +69,15 @@ Alternatively, you can use the `/send <PATH_TO_FILE>` command in the chat input 
 - `/send <PATH>` - Share a file or directory.
 - `/get <FILE_INDEX>` - Download a shared file.
 
+## Performance and Limitations
+
+The application's performance is not artificially limited and aims to maximize the use of available system resources. While the `iroh` project does not publish official benchmark numbers due to the high variability of peer-to-peer network conditions, its design aims to saturate the available network bandwidth between peers.
+
+- **Download/Upload Speed**: Transfer speeds are primarily limited by the network bandwidth of the participating peers, network latency, and CPU performance for encryption/decryption. In ideal conditions (e.g., a local network), transfers can be extremely fast, often limited only by disk I/O.
+- **File Size**: The system is designed to handle large files and directories. The main limitations are the available disk space on the receiving end and memory for processing file metadata (collections).
+- **Number of Peers**: The gossip protocol is efficient, but performance may degrade in chat rooms with a very large number of peers due to increased network traffic for message propagation.
+- **NAT Traversal**: Connectivity between peers behind restrictive firewalls or NATs depends on the availability and performance of relay servers. Direct connections are always preferred and offer the best performance.
+
 ## Building
 
 ```bash
